@@ -1,0 +1,32 @@
+.travel-footer {
+  background: #0c1735;
+  color: #d9e3ff;
+}
+
+
+.travel-footer h3,
+.travel-footer h5 {
+  color: white;
+  font-weight: 800;
+}
+
+
+.travel-footer a {
+  display: block;
+  color: #b8c8ef;
+  text-decoration: none;
+  margin: .55rem 0;
+}
+
+
+.travel-footer a:hover {
+  color: #ffd21c;
+}
+
+
+.footer-bottom {
+  border-top:
+    1px solid rgba(255,255,255,.1);
+
+  color: #9fb0d5;
+}

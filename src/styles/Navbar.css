@@ -1,0 +1,43 @@
+.travel-navbar {
+  background: linear-gradient(
+    110deg,
+    #0878ff,
+    #5b21f4
+  );
+
+  box-shadow:
+    0 6px 22px
+    rgba(25, 45, 100, 0.18);
+}
+
+
+.navbar-brand {
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+
+.brand-icon {
+  font-size: 1.8rem;
+}
+
+
+.travel-navbar .nav-link {
+  color: rgba(255,255,255,.9);
+  font-weight: 600;
+  padding: .8rem 1rem !important;
+}
+
+
+.travel-navbar .nav-link:hover,
+.travel-navbar .nav-link.active {
+  color: #ffd21c;
+}
+
+
+.nav-login,
+.nav-signup {
+  border-radius: 999px;
+  padding: .65rem 1.3rem;
+  font-weight: 700;
+}

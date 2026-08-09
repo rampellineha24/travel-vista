@@ -1,0 +1,219 @@
+.hero-section {
+  min-height: 76vh;
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+
+  color: white;
+}
+
+
+.hero-content {
+  padding: 6rem 0;
+}
+
+
+.hero-badge {
+  display: inline-block;
+
+  padding: .55rem 1rem;
+
+  border:
+    1px solid
+    rgba(255,255,255,.4);
+
+  border-radius: 999px;
+
+  background:
+    rgba(255,255,255,.12);
+
+  font-weight: 700;
+
+  letter-spacing: 1px;
+
+  font-size: .8rem;
+}
+
+
+.hero-content h1 {
+  font-size:
+    clamp(3rem, 7vw, 6rem);
+
+  line-height: .98;
+
+  font-weight: 900;
+
+  margin: 1.4rem 0;
+}
+
+
+.hero-content h1 span {
+  color: #ffd21c;
+}
+
+
+.hero-content p {
+  max-width: 700px;
+
+  margin:
+    0 auto 2rem;
+
+  font-size: 1.15rem;
+
+  color: #eef4ff;
+}
+
+
+.section-padding {
+  padding: 5rem 0;
+}
+
+
+.section-heading span,
+.eyebrow {
+  color: #1667e8;
+
+  font-weight: 800;
+
+  letter-spacing: 2px;
+
+  font-size: .78rem;
+}
+
+
+.section-heading h2,
+.why-section h2 {
+  font-size:
+    clamp(2rem,4vw,3.2rem);
+
+  font-weight: 900;
+
+  color: #132348;
+
+  margin: .5rem 0;
+}
+
+
+.section-heading p,
+.why-section p {
+  color: #687795;
+}
+
+
+.home-place-card {
+  height: 340px;
+
+  border-radius: 24px;
+
+  overflow: hidden;
+
+  position: relative;
+
+  box-shadow:
+    0 12px 30px
+    rgba(20,40,80,.13);
+}
+
+
+.home-place-card img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition:
+    transform .4s;
+}
+
+
+.home-place-card:hover img {
+  transform: scale(1.08);
+}
+
+
+.place-overlay {
+  position: absolute;
+
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  padding: 1.5rem;
+
+  color: white;
+
+  background:
+    linear-gradient(
+      transparent,
+      rgba(5,15,40,.9)
+    );
+}
+
+
+.place-overlay h3 {
+  font-weight: 800;
+}
+
+
+.why-section {
+  background: #f0f5ff;
+
+  padding: 5rem 0;
+}
+
+
+.feature-grid {
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 1rem;
+}
+
+
+.feature-grid div {
+  background: white;
+
+  padding: 1.5rem;
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 8px 24px
+    rgba(25,50,90,.07);
+}
+
+
+.feature-grid strong,
+.feature-grid span {
+  display: block;
+}
+
+
+.feature-grid strong {
+  color: #1667e8;
+}
+
+
+.feature-grid span {
+  color: #6a7894;
+
+  margin-top: .4rem;
+}
+
+
+@media(max-width:767px) {
+
+  .hero-section {
+    min-height: 70vh;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
